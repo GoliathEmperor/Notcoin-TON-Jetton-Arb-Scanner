@@ -28,4 +28,4 @@ By identifying price discrepancies instantly, the tool helps traders capitalize 
 Ready to start scanning for arbitrage opportunities? Head over to the releases page to download the latest version:
 
 [📥 Download Notcoin-TON-Jetton-Arb-Scanner (Releases)](../../releases)
-                     
+                      
